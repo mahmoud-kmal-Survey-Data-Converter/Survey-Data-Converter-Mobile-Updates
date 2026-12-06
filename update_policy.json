@@ -1,0 +1,26 @@
+{
+  "platform": "mobile",
+  "repo": "mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Mobile-Updates",
+  "mobile": {
+    "latest_version": "3.1.1",
+    "latest_build": 311,
+    "min_supported": "3.0.0",
+    "mandatory": false,
+    "release_date": "2026-11-29",
+    "files": {
+      "apk": {
+        "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Mobile-Updates/releases/download/mobile-v3.1.1/SurveyDataConverterMobile_v3.1.1.apk",
+        "sha256": "3c5fb7a75bb6e2ab50f8243a57176f14a7e08d1a391ddeba16168b8e7ec145da",
+        "size": 96354009,
+        "version_code": 311
+      }
+    },
+    "release_notes": [
+      "استخراج جداول PDF الرقمية (Visual-LTR و Logical-RTL والأرقام والـ DMS) بدون عكس النصوص، ودعم الملفات الممسوحة ضوئياً عبر Gemini 3 Flash التلقائي مع اكتشاف النماذج الحية بمفتاح مشفر مدمج",
+      "عرض المدينة والمحافظة تلقائياً عند تحديد موقع المؤذن عبر GPS، وضبط دقة مواقيت الصلاة على التقويم الفلكي المحدّث وتقريب الدقيقة الصحيح",
+      "فلترة مستعرض الملفات وصيغ الاستيراد وفق نوع التنسيق المختار مع فحص صارم للامتداد",
+      "رصد GNSS مباشر عبر شريحة الأقمار الصناعية فقط مع قياس التشتت الفعلي واستبعاد القفزات",
+      "تشغيل الأذان والأذكار المجدولة في الخلفية وبوصلة قبلة وتوجيه مستقرة"
+    ]
+  }
+}
