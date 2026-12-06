@@ -9,7 +9,7 @@
     "release_date": "2026-11-29",
     "files": {
       "apk": {
-        "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Mobile-Updates/releases/download/mobile-v3.1.1/SurveyDataConverterMobile_v3.1.1.apk",
+        "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Mobile-Updates/releases/download/mobile-v3.1.1/app-release.apk",
         "sha256": "3c5fb7a75bb6e2ab50f8243a57176f14a7e08d1a391ddeba16168b8e7ec145da",
         "size": 96354009,
         "version_code": 311
