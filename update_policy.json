@@ -2,25 +2,25 @@
   "platform": "mobile",
   "repo": "mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Mobile-Updates",
   "mobile": {
-    "latest_version": "3.1.1",
-    "latest_build": 311,
+    "latest_version": "3.4.0",
+    "latest_build": 340,
     "min_supported": "3.0.0",
     "mandatory": false,
-    "release_date": "2026-12-10",
+    "release_date": "2026-12-14",
     "files": {
       "apk": {
-        "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Mobile-Updates/releases/download/mobile-v3.1.1/SurveyDataConverterMobile_v3.1.1.apk",
-        "sha256": "26d92fd96d1d8b130bb75b216960ca35b134572273bc133738c91cd7113f5d05",
-        "size": 63143212,
-        "version_code": 311
+        "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Mobile-Updates/releases/download/mobile-v3.4.0/SurveyDataConverterMobile_v3.4.0.apk",
+        "sha256": "71d9ed179b5df72aa519bedeb1ba2a0a83cdef0849cb404891e47d857ba19dff",
+        "size": 38158375,
+        "version_code": 340
       }
     },
     "release_notes": [
-      "استوديو المحرر المساحي العائم: شريط أدوات علوي وسفلي احترافي بمساحة رسم كاملة مع عدسة التقاط ذكية وأبعاد هندسية",
-      "فحص أخطاء التركيب (Overlay QA): مطابقة نقاط الرفع المساحي مع اللوحة مع تلوين الفروق وتقرير انحراف فوري",
-      "خلفيات PDF والصور المعايرة: إدراج المخططات الممسوحة ضوئياً والصور ومعايرتها بنقطتين مع دعم استيراد وتصدير KML/KMZ",
-      "إدارة الأكواد والبحث الشامل: توصيل خطوط الأكواد تلقائياً وحساب الأطوال والمساحات (فدان/قيراط/سهم) ومجلد العمل السريع",
-      "تصدير متكامل وفتح مباشر: حفظ وتصدير PDF متجهي وجداول Excel مباشرة، وفتح ملفات DWG/DXF/SDR/GSI/KML/KMZ من التطبيقات الأخرى"
+      "محرك DWG أصلي متعدد المسارات: فتح سريع جداً للوحات DWG الكبيرة حتى 30+ ميجابايت مع تصدير KML/KMZ خفيف الذاكرة",
+      "مساحة عمل حية متعددة المجموعات: رتبة رئيس قسم والسينيور والمساح مع إدارة الأعضاء والقفل وتنظيف التخزين",
+      "إشعارات لحظية وفي الخلفية: تنبيه فوري عند وصول المهام والأزبلت وأول مشاهدة أو فتح ملف، حتى عند إغلاق التطبيق",
+      "توجيه ميداني متكامل: ربط المهمة بإحداثي GPS للفتح على الخريطة، تصوير ميداني بالكاميرا، وإرسال تعديلات الكاد للمهمة",
+      "متابعة أجهزة الموقع والمعايرة: تنبيهات أندرويد المجدولة قبل انتهاء المعايرة، سجل التجديد، وتذكير واتساب مع جهات الاتصال"
     ]
   }
 }
