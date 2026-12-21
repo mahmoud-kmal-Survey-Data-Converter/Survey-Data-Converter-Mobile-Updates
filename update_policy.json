@@ -2,25 +2,25 @@
   "platform": "mobile",
   "repo": "mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Mobile-Updates",
   "mobile": {
-    "latest_version": "3.4.0",
-    "latest_build": 340,
+    "latest_version": "3.4.1",
+    "latest_build": 341,
     "min_supported": "3.0.0",
     "mandatory": false,
-    "release_date": "2026-12-14",
+    "release_date": "2026-12-21",
     "files": {
       "apk": {
-        "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Mobile-Updates/releases/download/mobile-v3.4.0/SurveyDataConverterMobile_v3.4.0.apk",
-        "sha256": "aa762af2968c651b584bfa68189dd41412014f531a0de2e386894a3d2647e1f5",
-        "size": 37083836,
-        "version_code": 340
+        "url": "https://github.com/mahmoud-kmal-Survey-Data-Converter/Survey-Data-Converter-Mobile-Updates/releases/download/mobile-v3.4.1/SurveyDataConverterMobile_v3.4.1.apk",
+        "sha256": "450bed949348bd14c53223dcd5ab3c2b75eef6bdedaaa9449a2f547c7fb63805",
+        "size": 58519618,
+        "version_code": 341
       }
     },
     "release_notes": [
-      "تفعيل المكالمات الصوتية المباشرة المشفرة (P2P WebRTC) بنغمة رنين قانونية مميزة وجرس للمتصل، وإشعارات مكالمات فائتة، والفتح المباشر للمحادثة عند الضغط على الإشعار",
-      "تحسين التمرير التلقائي لشاشة المحادثة مع الكيبورد وإضافة زر العودة السريعة للأسفل عند وجود رسائل جديدة",
-      "رمز عين صغير على كل رسالة لعرض المشاهدات، وتحديد الرسائل للنسخ والمشاركة والحذف الجماعي، والرسائل الخاصة لعضو محدد",
-      "نغمة إشعار أصلية مميزة ورسائل صوتية عالية النقاء داخل المهام مع تحكم منشئ المجموعة",
-      "محرك DWG أصلي متعدد المسارات مع تصدير KML/KMZ، ومساحة عمل حية متعددة المجموعات (رئيس قسم > سينيور > مساح)"
+      "نظام التخزين السحابي المستقل لكل مجموعة عبر Google Drive الخاص بمنشئ المجموعة (Owner-Based Storage) مع الحفاظ على جميع صلاحيات ACL والملفات القديمة",
+      "دعم رفع مجلد كامل بأسمائها ومجلداتها الفرعية الحقيقية، أو تحديد عدة ملفات، أو مجلدات وملفات معاً بضغطة مطولة مع التحقق من SHA-256",
+      "تفعيل خادم TURN المجاني لتحسين المكالمات الصوتية على بيانات الهاتف (3G/4G) وإصلاح التمرير في قائمة الاتصال داخل المهام",
+      "تجربة واتساب للمكالمات: نغمة الرنين الافتراضية للهاتف، شاشة اتصال كاملة قابلة للإخفاء والتصغير، ومنع إشعارات المشاهدة المنبثقة",
+      "تحسين آلية التحديث: فحص صامت عند التشغيل، التحقق من شهادة توقيع الحزمة، والتنظيف التلقائي لملفات التحديث المؤقتة"
     ]
   }
 }
